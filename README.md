@@ -1,8 +1,7 @@
 <h1>Hi, I'm Michele</h1>
-<h3>I like Computers :)</h3>
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=F7DF1E&center=true&vCenter=true&width=500&lines=CS+student+%40+UNISA+%F0%9F%8E%93;" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=F7DF1E&center=true&vCenter=true&width=500&lines=+Welcome+%F0%9F%8E%93;" alt="Typing SVG" />
 </p>
 
 ---
